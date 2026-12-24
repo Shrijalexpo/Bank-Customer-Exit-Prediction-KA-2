@@ -8,8 +8,6 @@ Completed as **Assignment 2** for the IIT Madras Machine Learning Practice (MLP)
 
 [Watch the project walkthrough](https://youtu.be/pUUVIcMFuWA)
 
-*Replace the placeholder with your Google Drive or YouTube video link. If using Google Drive, set General Access to “Anyone with the link – Viewer”.*
-
 ## 📌 Problem Statement
 
 The objective is to predict whether a customer will leave a financial institution.
